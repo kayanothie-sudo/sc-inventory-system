@@ -1,0 +1,12 @@
+[tool.ruff]
+# Target Python version
+target-version = "py310"
+
+[tool.ruff.lint]
+# Enable naming checks (N) and type hint completeness checks (ANN)
+select = ["E", "F", "N", "ANN"]
+
+[tool.ruff.lint.flake8-annotations]
+# Strictly require type hints for user-defined function parameters and return values
+allow-star-arg-any = false
+ignore-fully-untyped = false
